@@ -1,0 +1,4 @@
+# Local settings with passwords and API keys: never commit these
+.env
+.env.*
+!.env.example
